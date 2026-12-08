@@ -1,0 +1,11 @@
+Flask
+Telethon
+python-telegram-bot
+aiohttp
+requests
+cryptg
+gTTS
+py-tgcalls
+qrcode[pil]
+yt-dlp
+uvloop; platform_system != "Windows"
